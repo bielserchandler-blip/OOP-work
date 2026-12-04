@@ -1,0 +1,17 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df = pd.read_csv("data01.csv")
+
+x = df['median_house_value'].median()
+
+print("Median house Value:",x)
+
+x = df['total_rooms'].median()
+
+#for val in df['total_rooms']:
+#    if val < 500
+
+
+df.fillna({"median_house_value":x},inplace=True)
+df.head(10)
